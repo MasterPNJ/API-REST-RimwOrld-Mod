@@ -234,3 +234,7 @@ Detail about a single map tile:
   "things": ["PlantPotato"]
 }
 ```
+
+## Contributions
+All contributions are welcome — forks, pull requests, and ideas are appreciated.
+If you reuse my work outside of this repository, please make sure to follow the MIT License and keep the original copyright notice.
